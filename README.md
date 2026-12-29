@@ -1,4 +1,4 @@
-![CI](https://github.com/seu-usuario/python-project-template/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/higorcamposs/python-project-template/actions/workflows/ci.yml/badge.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 
@@ -43,7 +43,7 @@ Inclui estrutura organizada com **src layout**, testes automatizados, Docker, Ma
 
 ### 1. Clonar o repositório
 ```bash
-git clone https://github.com/seu-usuario/python-project-template.git
+git clone https://github.com/higorcamposs/python-project-template.git
 cd python-project-template
 ```
 
